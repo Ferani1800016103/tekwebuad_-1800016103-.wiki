@@ -15,13 +15,12 @@ Node.js, alih-alih mengalokasikan thread untuk setiap poin, dia hanya akan membu
 ![Screenshot (270)](https://user-images.githubusercontent.com/62319796/76926640-6fd6de80-690f-11ea-9673-782059e4e5e2.png)
 
 - Langkah-langkah penginstalan NodeJs Pada Windows 10
-
-1). Download NodeJs pada website resmi
-2). ikuti instruksi instal aplikasi seperti biasa
-3). pilih destinasi NodeJs Ditempatkan
-4). pilih add to path pada custom setup
-5). Tunggu instalasi selesai dan dapat info bahwa NodeJs sudah terinstal
-6).setelah itu tulis lagi di command prompt node -v dan ketik lagi dibawahnya setelah di enter dengan tulisan npm -v maka akan muncul versi dari NodeJs itu sendiri
+1. Download NodeJs pada website resmi
+2. ikuti instruksi instal aplikasi seperti biasa
+3. pilih destinasi NodeJs Ditempatkan
+4. pilih add to path pada custom setup
+5. Tunggu instalasi selesai dan dapat info bahwa NodeJs sudah terinstal
+6. setelah itu tulis lagi di command prompt node -v dan ketik lagi dibawahnya setelah di enter dengan tulisan npm -v maka akan muncul versi dari NodeJs itu sendiri
 
 - inilah hasil screen shoot penginstalasian NodeJs Pada windows 10 beserta Hasilnya dalam Bentuk Screen Shoot 
 ![Screenshot (266)](https://user-images.githubusercontent.com/62319796/76926620-664d7680-690f-11ea-8119-b7369623636f.png)
