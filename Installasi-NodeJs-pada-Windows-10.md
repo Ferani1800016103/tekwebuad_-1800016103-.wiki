@@ -28,7 +28,8 @@ g. NodeJs memakai V8 yang selalu mengikuti perkembangan standar ECMAScript (nama
 
 **2. Ekosistem Sistem Operasi  pada Perangkat Anda?**
 
-Sistem Operasi windows 10
+Sistem operasi versi Windows 10 Pro 64 Bit
+
 ![Screenshot (270)](https://user-images.githubusercontent.com/62319796/76926640-6fd6de80-690f-11ea-9673-782059e4e5e2.png)
 
 **3. Langkah-Langkah Untuk Melakukan Installasi NodeJs Pada sistem Operasi Komputer Anda?** 
