@@ -24,7 +24,11 @@ Node.js, alih-alih mengalokasikan thread untuk setiap poin, dia hanya akan membu
 
 - inilah hasil screen shoot penginstalasian NodeJs Pada windows 10 beserta Hasilnya dalam Bentuk Screen Shoot 
 ![Screenshot (266)](https://user-images.githubusercontent.com/62319796/76926620-664d7680-690f-11ea-8119-b7369623636f.png)
+
 ![Screenshot (267)](https://user-images.githubusercontent.com/62319796/76926631-6b122a80-690f-11ea-8578-19101f0a3bc0.png)
+
+![1](https://user-images.githubusercontent.com/62319796/76926551-40c06d00-690f-11ea-9b66-a2fb0fc54dd5.png)
+
 ![Screenshot (269)](https://user-images.githubusercontent.com/62319796/76926635-6e0d1b00-690f-11ea-978d-0d3d146142b4.png)
-![1](https://user-images.githubusercontent.com/62319796/76926551-40c06d00-690f-11ea-9b66-a2fb0fc54dd5.png)   
+
 
