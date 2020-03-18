@@ -34,10 +34,15 @@ Sistem Operasi windows 10
 **3. Langkah-Langkah Untuk Melakukan Installasi NodeJs Pada sistem Operasi Komputer Anda?** 
 
 a. Download NodeJs pada website resmi.
+
 b. ikuti instruksi install aplikasi seperti biasa.
+
 c. pilih destinasi NodeJs Ditempatkan.
+
 d. pilih add to path pada custom setup.
+
 e. Tunggu installasi selesai dan dapat info bahwa NodeJs sudah terinstall.
+
 f. setelah itu tulis lagi di command prompt node -v dan ketik lagi dibawahnya setelah di enter dengan tulisan npm -v maka akan muncul versi dari NodeJs itu sendiri.
 
 **4. Cantumkan Hasil Installasi Berupa Screenshoot Versi NodeJs dan npm yang Berhasil Dipasang?**
