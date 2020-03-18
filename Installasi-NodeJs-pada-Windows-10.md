@@ -10,8 +10,7 @@ Untuk mengeksekusi Javascript sebagai bahasa server diperlukan engine yang cepat
 
 NodeJs, alih-alih mengalokasikan thread untuk setiap poin, dia hanya akan membuat thread hanya apabila ada event yang membutuhkan hal tersebut. Contohnya untuk kasus di atas, ketika program mengambil data dari database, program hanya akan membuat thread atau dengan kata lain mulai memproses poin ketiga hanya apabila data dari database sudah diterima, menggunakan callback. Selain itu, bila ada proses lain yang tidak tergantung pada data tadi, maka proses tersebut akan dijalankan tanpa harus menunggu pengambilan data selesai.
 
-* Kelebihan Memakai NodeJs : 
-a. NodeJs menggunakan bahasa pemrograman JavaScript yang diklaim sebagai bahasa pemrograman yang paling populer dan banyak dikenal oleh masyarakat luas
+* Kelebihan Memakai NodeJs :+1: a. NodeJs menggunakan bahasa pemrograman JavaScript yang diklaim sebagai bahasa pemrograman yang paling populer dan banyak dikenal oleh masyarakat luas
 
 b. NodeJs mampu menangani ribuan koneksi bersamaan dengan penggunaan resource minimum untuk setiap prosesnya
 
