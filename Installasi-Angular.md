@@ -17,6 +17,6 @@ Langkah - Langkahnya Sebagai Berikut :
 
 8. Buka Goggle tulis localhost:4200 muncul indeks seperti gambar dibawah ini 
 (maaf gak bisa masukkinnya jadi cuman bisa saya screnshoot)
-
+![image](https://user-images.githubusercontent.com/62320255/77840526-be5b6700-71b2-11ea-8e84-4d37743e512e.png)
 
 ![image](https://user-images.githubusercontent.com/62320255/77840499-76d4db00-71b2-11ea-9196-6725894286db.png)
