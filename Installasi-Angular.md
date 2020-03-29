@@ -16,3 +16,4 @@
 ![Angular 04](https://user-images.githubusercontent.com/62320255/77839998-8fda8d80-71ac-11ea-9577-528ca7137d97.jpg)
 
 8. Buka Goggle tulis localhost:4200 muncul indeks seperti gambar dibawah ini 
+file:///C:/Users/WIN7/Documents/SI/Tekweb%20Lanjut/halaman-utama.html
