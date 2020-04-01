@@ -7,10 +7,11 @@
 5. Buka foldernya Tekweb1800016103
 6. Buka folder di aplikasi file luhur / halaman-utama.html. Coding nya begini di halaman-utama.html dengan desain boostrap
 7. Buat dulu halaman halaman rumah, siswa, dan guru di git bash - ng buat halaman komponen / rumah - ng buat halaman komponen / guru - ng buat komponen halaman / siswa
-8. Hasil nya ter instal otomatis
-9. buka file app.routing.moudule.ts
-10. Buka file app.module.ts tambah suka
-11. buka file app.component.ts template ganti sesuaikan nama html yang dibuat
-12. Dan hasilnya bisa dilihat. 
+8. hasil nya file ter install otomatis pada tempat yang telah dipilih/kita pilih
+9. Buka file app.routing.moudule.ts tambah
+10. Lalu buka file app.component.ts template ganti sesuaikan nama html yang dibuat
+11. Lalu ketik codinganya yakni meliputi style css untuk design, html home, html student, dan juga html teachernya
+12. Maka akan keluar hasilnya seperti pentunjuk yang telah diikuti
+ 
 
 Nb : Mohon maaf hanya bisa mengumpulkan langkah-langkah, dikarenakan laptop mati dan tidak bisa dinyalakan kembali. 
