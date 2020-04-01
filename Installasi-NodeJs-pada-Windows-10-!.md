@@ -1,6 +1,4 @@
-Installasi NodeJs pada Windows 10!
-
-**1. Ulasan Mengenai NodeJs?** 
+**1. Ulasan Mengenai NodeJs ?** 
 
 NodeJs adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasis web dan ditulis dalam sintaks bahasa pemrograman JavaScript. Bila selama ini kita mengenal JavaScript sebagai bahasa pemrograman yang berjalan di sisi client / browser saja, maka NodeJs ada untuk melengkapi peran JavaScript sehingga bisa juga berlaku sebagai bahasa pemrograman yang berjalan di sisi server, seperti halnya PHP, Ruby, Perl, dan sebagainya. 
 
@@ -26,13 +24,13 @@ f. Database NoSQL seperti MongoDB dan CouchDB mendukung langsung Javascript sehi
 
 g. NodeJs memakai V8 yang selalu mengikuti perkembangan standar ECMAScript (nama standar resmi dari JavaScript, Namun JavaScript yang lebih dikenal dalam implementasinya), sehingga tidak perlu ada kekhawatiran bahwa browser tidak mendukung fitur-fitur di NodeJs.
 
-**2. Ekosistem Sistem Operasi  pada Perangkat Anda?**
+**2. Ekosistem Sistem Operasi  pada Perangkat Anda ?**
 
 Sistem operasi versi Windows 10 Pro 64 Bit
 
 ![Screenshot (270)](https://user-images.githubusercontent.com/62319796/76926640-6fd6de80-690f-11ea-9673-782059e4e5e2.png)
 
-**3. Langkah-Langkah Untuk Melakukan Installasi NodeJs Pada sistem Operasi Komputer Anda?** 
+**3. Langkah-Langkah Untuk Melakukan Installasi NodeJs Pada sistem Operasi Komputer Anda ?** 
 
 a. Download NodeJs pada website resmi.
 
@@ -46,7 +44,7 @@ e. Tunggu installasi selesai dan dapat info bahwa NodeJs sudah terinstall.
 
 f. setelah itu tulis lagi di command prompt node -v dan ketik lagi dibawahnya setelah di enter dengan tulisan npm -v maka akan muncul versi dari NodeJs itu sendiri.
 
-**4. Cantumkan Hasil Installasi Berupa Screenshoot Versi NodeJs dan npm yang Berhasil Dipasang?**
+**4. Cantumkan Hasil Installasi Berupa Screenshoot Versi NodeJs dan npm yang Berhasil Dipasang ?**
 
 ![1](https://user-images.githubusercontent.com/62319796/76926551-40c06d00-690f-11ea-9b66-a2fb0fc54dd5.png)
 
