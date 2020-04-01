@@ -11,7 +11,7 @@
 9. Buka file app.routing.moudule.ts tambah
 10. Lalu buka file app.component.ts template ganti sesuaikan nama html yang dibuat
 11. Lalu ketik codinganya yakni meliputi style css untuk design, html home, html student, dan juga html teachernya
-12. Maka akan keluar hasilnya seperti pentunjuk yang telah diikuti
+12. Maka akan keluar hasilnya 
  
 
 Nb : Mohon maaf hanya bisa mengumpulkan langkah-langkah, dikarenakan laptop mati dan tidak bisa dinyalakan kembali. 
