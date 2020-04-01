@@ -1,4 +1,4 @@
-Langkah - Langkahnya Sebagai Berikut : 
+**Langkah - Langkahnya Sebagai Berikut : **
 
 1. Buka command (cmd) di laptop atau komputer anda.
 ![Angular 01](https://user-images.githubusercontent.com/62320255/77839987-6a4d8400-71ac-11ea-86fb-6a5214c7e158.jpg)
